@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:stretchColumns="1">
+
+    <!-- Заголовки -->
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:text="Продукты"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="#D3D3D3"
+            android:padding="8dp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:text="Куплено"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:background="#D3D3D3"
+            android:padding="8dp" />
+    </TableRow>
+
+    <!-- Строка 1 -->
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:text="Молоко"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:padding="8dp" />
+
+        <CheckBox
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:gravity="center" />
+    </TableRow>
+
+    <!-- Строка 2 -->
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:text="Хлеб"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:padding="8dp" />
+
+        <CheckBox
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:gravity="center" />
+    </TableRow>
+
+    <!-- Строка 3 -->
+    <TableRow>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:text="Яйца"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:padding="8dp" />
+
+        <CheckBox
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:gravity="center" />
+    </TableRow>
+
+</TableLayout>

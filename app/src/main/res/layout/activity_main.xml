@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:gravity="center_horizontal">
+
+        <!-- Заголовок -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Лабораторная работа №3"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginBottom="16dp" />
+
+        <!-- 1. LinearLayout -->
+        <Button
+            android:id="@+id/btnLinear"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="LinearLayout"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- 2. TableLayout -->
+        <Button
+            android:id="@+id/btnTable"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="TableLayout"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- 3. FrameLayout -->
+        <Button
+            android:id="@+id/btnFrame"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="FrameLayout"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- 4. RelativeLayout -->
+        <Button
+            android:id="@+id/btnRelative"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="RelativeLayout"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- 5. ConstraintLayout -->
+        <Button
+            android:id="@+id/btnConstraint"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="ConstraintLayout"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- 6. GridLayout -->
+        <Button
+            android:id="@+id/btnGrid"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="GridLayout"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- 7. Программный Layout -->
+        <Button
+            android:id="@+id/btnProgrammatic"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="Программный Layout"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- 8. Совместное использование -->
+        <Button
+            android:id="@+id/btnCombined"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="Совместное использование"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- 9. Стили и темы -->
+        <Button
+            android:id="@+id/btnStyles"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:text="Стили и темы"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp" />
+
+    </LinearLayout>
+
+</ScrollView>
